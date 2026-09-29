@@ -47,8 +47,8 @@ Before running this application, ensure you have the following installed:
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd "My Project UVT"
+   git clone https://github.com/engr-muhammad-mansoor/airline-management-system.git
+   cd airline-management-system
    ```
 
 2. **Configure Database Connection**
